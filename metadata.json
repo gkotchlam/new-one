@@ -1,0 +1,6 @@
+{
+  "name": "Partner",
+  "description": "ავტო ნაწილების მოძიებისა და იმპორტის ინოვაციური პლატფორმა მძღოლებისა და დაშლილების გამყიდველებისთვის",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
